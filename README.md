@@ -17,3 +17,14 @@ This repository contains the work completed for DevOps Assignment 2.
 
 ## Docker Test
 Docker installation was verified successfully using the hello-world container.
+
+## VM2 Configuration – SonarQube
+
+- Cloud Platform: Microsoft Azure
+- Operating System: Ubuntu 24.04
+- VM Name: sonarqube-vm
+- Java: OpenJDK 21
+- Database: PostgreSQL 16
+- SonarQube: Community Build 26.11.0.134175
+- SonarQube Service: Active and running
+- SonarQube URL: http://158.23.251.148:9000
